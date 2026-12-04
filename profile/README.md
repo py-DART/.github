@@ -10,6 +10,11 @@ repo: 🐍 [pyDARTdiags](https://github.com/NCAR/pyDARTdiags)
 Projects:  
    * [Roadmap to v1](https://github.com/orgs/py-DART/projects/1)
 
+## dartobsgen
+
+repo: 🎯 [dartobsgen](https://github.com/CROCODILE-CESM/dartobsgen)
+   * Python package that generates non-overlapping DART obs_seq files from pluggable observation data sources
+
 ## pyDARTLAB
 
 repo: 🐌 [pyDARTLAB](https://github.com/NCAR/pyDARTLAB) 
