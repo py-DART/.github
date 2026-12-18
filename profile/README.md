@@ -15,6 +15,11 @@ Projects:
 repo: 🎯 [dartobsgen](https://github.com/CROCODILE-CESM/dartobsgen)
    * Python package that generates non-overlapping DART obs_seq files from pluggable observation data sources
 
+## OSSElab
+
+repo: 🔬[OSSELab](https://github.com/CROCODILE-CESM/OSSELab)
+   * Python package for creating synthetic observing networks
+
 ## pyDARTLAB
 
 repo: 🐌 [pyDARTLAB](https://github.com/NCAR/pyDARTLAB) 
